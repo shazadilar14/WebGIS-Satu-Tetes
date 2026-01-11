@@ -1,0 +1,31 @@
+/* Import inti dari Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mengatur agar tinggi peta selalu penuh di dalam containernya */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  background-color: #0f172a; /* Warna gelap agar senada saat loading peta */
+}
+/* Kustomisasi scrollbar agar terlihat lebih modern (gelap) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
+/* Menghilangkan border putih di popup peta agar lebih clean */
+.leaflet-popup-content-wrapper {
+  background: #ffffff !important;
+  color: #000 !important;
+  border-radius: 12px !important;
+}
